@@ -1,0 +1,43 @@
+{
+    "dataset": {
+        "name": "WikiText-2 raw",
+        "file": "train.txt",
+        "file_size_bytes": 10951562,
+        "total_characters": 10929707,
+        "vocab_size": 1013,
+        "training_characters": 9836736,
+        "validation_characters": 1092971,
+        "tokenization": "character-level",
+        "train_fraction": 0.9,
+        "validation_fraction": 0.1
+    },
+    "hyperparameters": {
+        "block_size": 256,
+        "batch_size": 64,
+        "max_iters": 10000,
+        "eval_interval": 500,
+        "eval_iters": 50,
+        "learning_rate": 0.0005,
+        "n_embed": 128,
+        "n_head": 4,
+        "n_layer": 4,
+        "feedforward_dim": 512,
+        "optimizer": "Adam"
+    },
+    "model": {
+        "num_parameters": 1084917
+    },
+    "hardware": {
+        "machine": "x86_64",
+        "platform": "Linux-6.17.0-41-generic-x86_64-with-glibc2.42",
+        "device": "cuda",
+        "pytorch_version": "2.7.1+cu126"
+    },
+    "training": {
+        "training_time_seconds": 196.81665169098414,
+        "training_time_minutes": 3.280277528183069,
+        "tokens_processed": 163840000,
+        "final_train_loss": 1.3407618999481201,
+        "final_val_loss": 1.4353995323181152
+    }
+}
